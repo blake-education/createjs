@@ -4,11 +4,14 @@
   "description": "A suite of modular libraries and tools which work together or independently to enable rich interactive content on open web technologies via HTML5.",
   "license": "MIT",
   "main": "dist/createjs.js",
+  "types": "dist/createjs.d.ts",
   "exports": {
-    ".": "./dist/createjs.js"
+    ".": {
+      "types": "./dist/createjs.d.ts",
+      "default": "./dist/createjs.js"
+    }
   },
-  "publishConfig": {
-  },
+  "publishConfig": {},
   "repository": {
     "type": "git",
     "url": "https://github.com/blake-education/createjs.git"
