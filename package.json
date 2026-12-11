@@ -11,6 +11,9 @@
       "default": "./dist/createjs.js"
     }
   },
+  "files": [
+    "dist"
+  ],
   "publishConfig": {
     "access": "restricted"
   },
